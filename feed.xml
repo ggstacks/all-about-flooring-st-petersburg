@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>ALL ABOUT FLOORING ST. PETERSBURG - Flooring Company News</title>
+    <link>https://{username}.github.io/{repo}</link>
+    <description>Latest flooring company news and tips from ALL ABOUT FLOORING ST. PETERSBURG in St. Petersburg, Florida.</description>
+    <language>en-us</language>
+    <lastBuildDate>Wed, 06 May 2026 11:27:49 GMT</lastBuildDate>
+    <atom:link href="https://{username}.github.io/{repo}/feed.xml" rel="self" type="application/rss+xml"/>
+    <managingEditor>allaboutflooring.fl@gmail.com (ALL ABOUT FLOORING ST. PETERSBURG)</managingEditor>
+    <webMaster>allaboutflooring.fl@gmail.com (ALL ABOUT FLOORING ST. PETERSBURG)</webMaster>
+    
+  </channel>
+</rss>
